@@ -1,0 +1,16 @@
+[project]
+name = "incident-agent"
+version = "0.1.0"
+description = "Demo: an AI agent that triages server alerts inside a guard, with a tamper-evident record of what it really did."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+incident-agent = "incident_agent.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["incident_agent"]
